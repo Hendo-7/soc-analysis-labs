@@ -1,6 +1,31 @@
 # SOC Analysis Labs
 
-Two runnable exercises for practicing first-pass security operations triage. The examples and inputs are synthetic, not findings from a real incident. Both programs run offline with Python 3.9+ and the standard library.
+A defensive-security portfolio with an Ubuntu/Kali build log and four reproducible SOC exercises. The workstation is a real home-lab build; all investigation inputs are synthetic. Nothing here is production telemetry or a tool for taking action on live systems.
+
+## Start here
+
+| Project | What to look for |
+| --- | --- |
+| [Ubuntu/Kali workstation](terminal-workstation.md) | How a two-window startup and placement issue was isolated and fixed |
+| [Windows sign-in investigation](account-incident.md) | An evidence timeline, an escalation handoff, and what the logs cannot prove |
+| [Vulnerability remediation queue](remediation-queue.md) | How exposure, confidence, and a clean retest change the decision |
+| [UTC evidence timeline](#01--build-a-utc-evidence-timeline) | Mixed-offset events normalized with source line numbers |
+| [Identity alert triage](#02--explain-a-sign-in-disposition) | When a familiar VPN does not justify closing an alert |
+| [SSH triage field note](https://github.com/Hendo-7/Hendo-7/blob/main/ssh-triage-field-note.md) | A separate worked example of a failed versus expected SSH sign-in |
+
+## Quickstart
+
+Use Python 3.9+; no third-party packages, cloud account, credentials, or live targets are needed. Clone the repo or download and extract its ZIP, then run these from the repository root:
+
+```sh
+git clone https://github.com/Hendo-7/soc-analysis-labs.git
+cd soc-analysis-labs
+python3 analyst_workbench.py correlate incident-evidence.json
+python3 analyst_workbench.py remediate vulnerability-fixture.json
+python3 -m unittest discover -v
+```
+
+**Expected:** the correlation exercise returns evidence IDs W-101, E-203 and N-305, flagged for analyst review. The remediation exercise puts EDGE-01 first and keeps APP-04 open for a retest. On Windows, use `py -3` if `python3` is unavailable.
 
 ## 01 / Build a UTC evidence timeline
 
@@ -38,4 +63,4 @@ Input fields: `case` (nonempty string) and `known_vpn`, `expected_device`, `unex
 python3 -m unittest -v
 ```
 
-The tests exercise mixed UTC offsets, tied timestamps, invalid input, decision branches, and a known VPN that does not override escalation. In a real SOC, replace this exercise’s decision table with the team’s documented policy and verify the underlying evidence first.
+The tests cover time offsets, tied timestamps, malformed input, wrong-user or wrong-host correlation, a five-minute correlation window, VPN context, and remediation retests. In a real SOC, replace this exercise’s decision table with the team’s documented policy and verify the underlying evidence first.
