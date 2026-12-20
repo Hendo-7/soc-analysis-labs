@@ -1,0 +1,6 @@
+[
+ {"id":"N-305","kind":"flow","time":"2026-01-14T14:04:11Z","host":"WS-14","destination":"198.51.100.24"},
+ {"id":"W-101","kind":"login_success","time":"2026-01-14T09:02:10-05:00","host":"WS-14","account":"lab-ops","event_id":4624},
+ {"id":"V-090","kind":"vpn_success","time":"2026-01-14T14:04:35Z","host":"WS-14","account":"lab-employee"},
+ {"id":"E-203","kind":"suspicious_process","time":"2026-01-14T14:03:01Z","host":"WS-14","account":"lab-ops"}
+]
