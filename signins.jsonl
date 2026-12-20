@@ -1,0 +1,4 @@
+{"case":"synthetic-known-vpn","known_vpn":true,"expected_device":true,"unexpected_privileged_activity":false}
+{"case":"synthetic-new-device-and-privilege","known_vpn":false,"expected_device":false,"unexpected_privileged_activity":true}
+{"case":"synthetic-vpn-is-not-an-allowlist","known_vpn":true,"expected_device":false,"unexpected_privileged_activity":true}
+{"case":"synthetic-missing-network-context","known_vpn":false,"expected_device":true,"unexpected_privileged_activity":false}

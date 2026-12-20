@@ -1,0 +1,4 @@
+{"timestamp":"2026-10-01T09:05:00-05:00","source":"ubuntu-lab","actor":"account-a","event":"ssh_session_opened"}
+{"timestamp":"2026-10-01T15:03:00+01:00","source":"identity-lab","actor":"account-a","event":"sign_in_observed"}
+{"timestamp":"2026-10-01T14:03:00Z","source":"ubuntu-lab","actor":"account-b","event":"ssh_auth_rejected"}
+{"timestamp":"2026-10-01T14:04:30.250Z","source":"ubuntu-lab","actor":"account-a","event":"ssh_auth_accepted"}
