@@ -2,7 +2,7 @@
 
 An Ubuntu and Kali home lab, practical CySA+ coursework, and four SOC investigation exercises using synthetic data.
 
-**[CySA+ practical coursework](cysa-coursework.md):** Windows hardening, phishing and network analysis, Nessus vulnerability management, CVSS interpretation, and risk assessment. Coursework is documented separately from the reproducible synthetic investigations below.
+**[CySA+ practical coursework](cysa-coursework.md):** Windows hardening, phishing and network analysis, Nessus vulnerability management, CVSS interpretation, risk assessment, incident response, and digital forensics. Coursework is documented separately from the reproducible synthetic investigations below.
 
 ## Start here
 
