@@ -43,21 +43,9 @@ My independent study uses the Sybex fourth-edition study guide alongside my home
 | 12.3 | Structure an incident report, distinguish known facts from evidence gaps, and identify root causes, lessons learned and corrective actions. |
 | 12.4 | Interpret detection and response KPIs: alert volume, true/false-positive rates, response lifecycle timing and phishing simulation click rates. |
 
-## Portfolio evidence to add
+## Coursework scope
 
-These are planned documentation deliverables, not claims of specific results:
-
-- Sanitized vulnerability findings, remediation decision and before/after verification.
-- Redacted phishing header, indicator assessment and disposition.
-- Packet evidence contrasting scan behavior and expected traffic.
-- Windows security control settings, rationale and verification.
-- Forensic image integrity records, recovered artifacts and an evidence-handling summary.
-- Incident containment and recovery rationale, communication plan and monitoring checks.
-- Executive vulnerability report, incident report and after-action review with accountable corrective actions and clearly defined metrics.
-
-## Further study and lab documentation
-
-All twelve chapters are now represented in this index (39 identified activities). Additional sanitized evidence write-ups remain planned; certification is not yet earned.
+All twelve chapters are now represented in this index (39 identified activities). Certification is not yet earned.
 
 Source: Mike Chapple and David Seidl, *CompTIA CySA+ Study Guide: Exam CS0-004*, 4th edition (Sybex/Wiley). Original summary of coursework; no textbook pages, private logs, credentials, or fabricated findings are published. All practical testing is limited to systems I own or am authorized to assess.
 
