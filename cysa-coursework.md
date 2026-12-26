@@ -1,6 +1,6 @@
 # CySA+ (CS0-004) | Practical Coursework
 
-My independent study uses the Sybex fourth-edition study guide alongside my home lab. This index covers chapter-based coursework through Chapter 11 (December 2026), based on my completed study and exercise activity. It describes the training scope; individual lab results and sanitized evidence are not yet included. This is personal training, not commercial SOC experience.
+My independent study uses the Sybex fourth-edition study guide alongside my home lab. This index covers chapter-based coursework across Chapters 1–12 (December 2026), based on my completed study and exercise activity. It describes the training scope; individual lab results and sanitized evidence are not yet included. This is personal training, not commercial SOC experience.
 
 ## Technical labs and applied analysis
 
@@ -38,6 +38,10 @@ My independent study uses the Sybex fourth-edition study guide alongside my home
 | 10.3 | Evidence acquisition, preservation, chain of custody, integrity and forensic tooling. |
 | 11.1 | Media sanitization decisions: clear, purge or destroy based on sensitivity and reuse. |
 | 11.2 | Containment, scope, impact, isolation, escalation, eradication and continuous monitoring. |
+| 12.1 | Communicate vulnerability priorities, compensating controls, recurring findings and remediation blockers to leadership. |
+| 12.2 | Evaluate public incident disclosures for stakeholder needs, follow-up information and planned response actions. |
+| 12.3 | Structure an incident report, distinguish known facts from evidence gaps, and identify root causes, lessons learned and corrective actions. |
+| 12.4 | Interpret detection and response KPIs: alert volume, true/false-positive rates, response lifecycle timing and phishing simulation click rates. |
 
 ## Portfolio evidence to add
 
@@ -49,10 +53,11 @@ These are planned documentation deliverables, not claims of specific results:
 - Windows security control settings, rationale and verification.
 - Forensic image integrity records, recovered artifacts and an evidence-handling summary.
 - Incident containment and recovery rationale, communication plan and monitoring checks.
+- Executive vulnerability report, incident report and after-action review with accountable corrective actions and clearly defined metrics.
 
 ## Further study and lab documentation
 
-Chapter 12 coursework and additional evidence write-ups remain to be added.
+All twelve chapters are now represented in this index (39 identified activities). Additional sanitized evidence write-ups remain planned; certification is not yet earned.
 
 Source: Mike Chapple and David Seidl, *CompTIA CySA+ Study Guide: Exam CS0-004*, 4th edition (Sybex/Wiley). Original summary of coursework; no textbook pages, private logs, credentials, or fabricated findings are published. All practical testing is limited to systems I own or am authorized to assess.
 
