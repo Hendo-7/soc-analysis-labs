@@ -2,6 +2,8 @@
 
 An Ubuntu and Kali home lab, practical CySA+ coursework, and four SOC investigation exercises using synthetic data.
 
+**Certifications earned:** CompTIA Security+ and CompTIA CySA+ (CS0-004), December 2026.
+
 **[CySA+ practical coursework](cysa-coursework.md):** Windows hardening, phishing and network analysis, Nessus vulnerability management, CVSS interpretation, risk assessment, incident response, digital forensics, vulnerability and incident reporting, and SOC performance metrics. All twelve chapters are represented. Coursework is documented separately from the reproducible synthetic investigations below.
 
 ## Start here
@@ -59,25 +61,3 @@ python3 triage.py signins.jsonl
 
 <details>
 <summary>Inputs and analyst notes</summary>
-
-For each case, the tool returns a decision, reason codes, and one next check. It does not connect to an identity provider, block access, or close an incident.
-
-| Synthetic situation | Suggested disposition |
-| --- | --- |
-| Verified VPN egress, expected device, no unexpected privileged activity | Document expected context |
-| Unexpected device and unexpected privileged activity, even with a known VPN | Escalate for review |
-| Other combinations, including unresolved network context | Investigate context |
-
-Input fields: `case` (nonempty string) and `known_vpn`, `expected_device`, `unexpected_privileged_activity` (JSON booleans). These flags are facts an analyst has already assessed for the exercise. A false VPN flag means the expected VPN context is not verified; it does not label a source malicious. Unknown evidence should be investigated before case closure.
-
-**Analyst check:** What independent log would change the second disposition? Start by linking the sign-in and privileged action to the same session. Don’t infer a compromised account from a new device alone.
-
-</details>
-
-## Verify
-
-```sh
-python3 -m unittest -v
-```
-
-The tests check evidence ordering, correlation, triage decisions, and remediation retests.
