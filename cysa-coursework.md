@@ -1,6 +1,6 @@
 # CySA+ (CS0-004) | Practical Coursework
 
-My independent study uses the Sybex fourth-edition study guide alongside my home lab. This index covers chapter-based coursework across Chapters 1–12 (December 2026), based on my completed study and exercise activity. It describes the training scope; individual lab results and sanitized evidence are not yet included. This is personal training, not commercial SOC experience.
+My independent study used the Sybex fourth-edition study guide alongside my home lab. This index covers chapter-based coursework across Chapters 1–12 (December 2026), based on my completed study and exercise activity. It describes the training scope; individual lab results and sanitized evidence are not yet included. This is personal training, not commercial SOC experience.
 
 ## Technical labs and applied analysis
 
@@ -45,8 +45,6 @@ My independent study uses the Sybex fourth-edition study guide alongside my home
 
 ## Coursework scope
 
-All twelve chapters are now represented in this index (39 identified activities). Certification is not yet earned.
+All twelve chapters are now represented in this index (39 identified activities). I earned the CompTIA CySA+ (CS0-004) certification on December 29, 2026.
 
 Source: Mike Chapple and David Seidl, *CompTIA CySA+ Study Guide: Exam CS0-004*, 4th edition (Sybex/Wiley). Original summary of coursework; no textbook pages, private logs, credentials, or fabricated findings are published. All practical testing is limited to systems I own or am authorized to assess.
-
-[Back to SOC Analysis Labs](README.md)
